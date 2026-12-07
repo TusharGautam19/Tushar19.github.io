@@ -1,0 +1,66 @@
+
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Professional top-right navigation */
+.portfolio-nav {
+  position: absolute;
+  top: 18px;
+  right: 24px;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 5px;
+}
+
+.portfolio-nav a {
+  color: white;
+  background: rgba(0, 0, 0, 0.18);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 9px 12px;
+  border-radius: 5px;
+  transition: background 0.2s ease;
+}
+
+.portfolio-nav a:hover {
+  color: white;
+  background: rgba(0, 0, 0, 0.35);
+  text-decoration: none;
+}
+
+/* Resume download button */
+.resume-download {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #155799;
+  color: white !important;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.resume-download:hover {
+  background: #0d3f70;
+  text-decoration: none;
+}
+
+/* Responsive navigation for phones */
+@media screen and (max-width: 900px) {
+  .portfolio-nav {
+    position: static;
+    justify-content: center;
+    margin-bottom: 24px;
+    gap: 6px;
+  }
+
+  .portfolio-nav a {
+    background: #155799;
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+}
