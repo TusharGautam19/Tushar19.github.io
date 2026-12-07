@@ -1,12 +1,18 @@
+
+<nav class="portfolio-nav" aria-label="Portfolio navigation">
+  <a href="#about-me">About Me</a>
+  <a href="#projects">Projects</a>
+  <a href="#technical-skills">Technical Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#resume">Resume</a>
+  <a href="#contact">Contact</a>
+</nav>
+
 **Welcome to My Portfolio!**
 
 Hello everyone! My name is Tushar Gautam and I am currently studying at the University of Washington-Tacoma. I have a keen interest in programming and technology and someday hope to build up a career in the technological field.
 
 Currently, I am working on improving my programming knowledge and skills while at the same time trying to figure out the area of technology that I am interested in the most.
-
-**Explore My Portfolio**
-
-[About Me](#about-me) | [Projects](#projects) | [Technical Skills](#technical-skills) | [Experience](#experience) | [Resume](#resume) | [Contact](#contact)
 
 ### About Me
 
@@ -60,25 +66,6 @@ Transaction management seems difficult to me because users may input incorrect d
 
 It would be great to get used to working with Java.
 
-#### Project 3: Personal Portfolio Website
-
-**Status:** Published (Ongoing Improvements)
-
-**Technologies Used:** Markdown, GitHub, GitHub Pages, and Jekyll (Cayman Theme)
-
-**Description:**
-
-This portfolio is one of the projects that I have been working on. I developed this portfolio for sharing a little bit about me, my education, programming experience, and projects.
-
-Apart from this, I needed a place where I can record my progress and upload more of my work as I go ahead with my classes.
-
-**Challenges and Key Learnings:**
-
-Working on this portfolio has been an educational experience in learning more about GitHub, managing my Markdown files, and building my website using GitHub Pages.
-
-One of the issues that I had to solve was how to display everything properly, such as the navigation and resume pages. I am still making changes to the way it looks.
-**Project Repository:** [View My Portfolio on GitHub](https://github.com/TusharGautam19/Tushar19.github.io)
-
 ### Technical Skills
 
 **Programming Languages**
@@ -131,7 +118,7 @@ There have been various types of difficulty levels in some of these assignments.
 
 You can view my resume below for more information about my education and work experience.
 
-**[View or Download My Resume](Tushar-Resume.pdf)**
+<a class="resume-download" href="Tushar-Resume.pdf" download="Tushar-Gautam-Resume.pdf">View or Download My Resume (PDF)</a>
 
 ### Contact
 
