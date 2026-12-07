@@ -3,38 +3,72 @@
 
 @import "jekyll-theme-cayman";
 
-/* Navigation belongs inside the banner, not beneath the page content. */
-.page-header {
-  position: relative;
-}
+/* Always-visible navigation, transparent over the large hero banner. */
 .portfolio-nav {
-  position: absolute;
-  top: 16px;
-  right: 22px;
-  z-index: 5;
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 1000;
   display: flex;
-  gap: 6px;
-  flex-wrap: wrap;
+  align-items: center;
   justify-content: flex-end;
-  max-width: calc(100% - 44px);
+  gap: 1rem;
+  min-height: 64px;
+  padding: 10px 24px;
+  background: transparent;
+  transition: background 200ms ease, box-shadow 200ms ease, padding 200ms ease;
 }
-.portfolio-nav a {
+.portfolio-nav .nav-brand {
+  display: none;
+  margin-right: auto;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+}
+.portfolio-nav .nav-links {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.portfolio-nav .nav-links a {
   display: inline-block;
-  color: #ffffff;
+  color: white;
+  text-decoration: none;
   font-size: 0.82rem;
+  font-weight: 600;
   line-height: 1.4;
-  text-decoration: none;
-  padding: 8px 11px;
-  border: 1px solid rgba(255,255,255,0.38);
-  border-radius: 5px;
-  background: rgba(255,255,255,0.09);
+  padding: 9px 11px;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 6px;
+  background: rgba(0,0,0,0.12);
 }
-.portfolio-nav a:hover,
-.portfolio-nav a:focus {
-  color: #ffffff;
+.portfolio-nav .nav-links a:hover,
+.portfolio-nav .nav-links a:focus {
+  color: white;
   text-decoration: none;
-  background: rgba(255,255,255,0.23);
+  background: rgba(255,255,255,0.22);
 }
+/* Compact opaque bar replaces the hero as it scrolls away. */
+.portfolio-nav.is-scrolled {
+  min-height: 52px;
+  padding: 5px 24px;
+  background: rgba(18,72,115,0.97);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+}
+.portfolio-nav.is-scrolled .nav-brand { display: inline-block; }
+.portfolio-nav.is-scrolled .nav-links a {
+  padding: 7px 10px;
+  border-color: transparent;
+  background: transparent;
+}
+.portfolio-nav.is-scrolled .nav-links a:hover,
+.portfolio-nav.is-scrolled .nav-links a:focus {
+  background: rgba(255,255,255,0.17);
+}
+html { scroll-padding-top: 85px; }
 .resume-download {
   display: inline-block;
   padding: 11px 18px;
@@ -44,23 +78,28 @@
   text-decoration: none;
   font-weight: 600;
 }
-.resume-download:hover {
-  background: #104678;
-  text-decoration: none;
-}
-@media screen and (max-width: 900px) {
-  .page-header {
-    padding-top: 2rem;
-  }
+.resume-download:hover { background: #104678; text-decoration: none; }
+@media (max-width: 900px) {
   .portfolio-nav {
-    position: static;
-    max-width: 100%;
+    position: sticky;
+    top: 0;
     justify-content: center;
-    margin: 0 0 1.5rem;
-    gap: 6px;
+    padding: 8px 10px;
+    background: #155799;
+    min-height: unset;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
   }
-  .portfolio-nav a {
-    font-size: 0.78rem;
-    padding: 7px 9px;
+  .portfolio-nav .nav-links { justify-content: center; gap: 2px; }
+  .portfolio-nav .nav-links a {
+    font-size: 0.72rem;
+    padding: 6px 7px;
+    border-color: transparent;
+    background: transparent;
   }
+  .portfolio-nav.is-scrolled { padding: 8px 10px; }
+  .portfolio-nav .nav-brand, .portfolio-nav.is-scrolled .nav-brand { display: none; }
+  html { scroll-padding-top: 120px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-nav { transition: none; }
 }
