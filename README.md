@@ -131,7 +131,7 @@ There have been various types of difficulty levels in some of these assignments.
 
 You can view my resume below for more information about my education and work experience.
 
-**[View or Download My Resume](Resume%20-%20Tushar.pdf)**
+**[View or Download My Resume](Tushar-Resume.pdf)**
 
 ### Contact
 
