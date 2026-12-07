@@ -1,66 +1,66 @@
-
 ---
 ---
 
-@import "{{ site.theme }}";
+@import "jekyll-theme-cayman";
 
-/* Professional top-right navigation */
+/* Navigation belongs inside the banner, not beneath the page content. */
+.page-header {
+  position: relative;
+}
 .portfolio-nav {
   position: absolute;
-  top: 18px;
-  right: 24px;
-  z-index: 10;
+  top: 16px;
+  right: 22px;
+  z-index: 5;
   display: flex;
+  gap: 6px;
   flex-wrap: wrap;
   justify-content: flex-end;
-  gap: 5px;
+  max-width: calc(100% - 44px);
 }
-
 .portfolio-nav a {
-  color: white;
-  background: rgba(0, 0, 0, 0.18);
+  display: inline-block;
+  color: #ffffff;
+  font-size: 0.82rem;
+  line-height: 1.4;
   text-decoration: none;
-  font-size: 13px;
-  font-weight: 500;
-  padding: 9px 12px;
+  padding: 8px 11px;
+  border: 1px solid rgba(255,255,255,0.38);
   border-radius: 5px;
-  transition: background 0.2s ease;
+  background: rgba(255,255,255,0.09);
 }
-
-.portfolio-nav a:hover {
-  color: white;
-  background: rgba(0, 0, 0, 0.35);
+.portfolio-nav a:hover,
+.portfolio-nav a:focus {
+  color: #ffffff;
   text-decoration: none;
+  background: rgba(255,255,255,0.23);
 }
-
-/* Resume download button */
 .resume-download {
   display: inline-block;
-  padding: 12px 20px;
-  background: #155799;
-  color: white !important;
+  padding: 11px 18px;
   border-radius: 6px;
+  background: #155799;
+  color: #fff !important;
+  text-decoration: none;
   font-weight: 600;
-  text-decoration: none;
 }
-
 .resume-download:hover {
-  background: #0d3f70;
+  background: #104678;
   text-decoration: none;
 }
-
-/* Responsive navigation for phones */
 @media screen and (max-width: 900px) {
+  .page-header {
+    padding-top: 2rem;
+  }
   .portfolio-nav {
     position: static;
+    max-width: 100%;
     justify-content: center;
-    margin-bottom: 24px;
+    margin: 0 0 1.5rem;
     gap: 6px;
   }
-
   .portfolio-nav a {
-    background: #155799;
-    font-size: 12px;
-    padding: 8px 10px;
+    font-size: 0.78rem;
+    padding: 7px 9px;
   }
 }
