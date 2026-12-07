@@ -1,13 +1,4 @@
 
-<nav class="portfolio-nav" aria-label="Portfolio navigation">
-  <a href="#about-me">About Me</a>
-  <a href="#projects">Projects</a>
-  <a href="#technical-skills">Technical Skills</a>
-  <a href="#experience">Experience</a>
-  <a href="#resume">Resume</a>
-  <a href="#contact">Contact</a>
-</nav>
-
 **Welcome to My Portfolio!**
 
 Hello everyone! My name is Tushar Gautam and I am currently studying at the University of Washington-Tacoma. I have a keen interest in programming and technology and someday hope to build up a career in the technological field.
